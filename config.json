@@ -1,0 +1,26 @@
+{
+    "table_name": "users",
+    "row_count": 50,
+    "columns": [
+        {
+            "name": "first_name",
+            "type": "first_name"
+        },
+        {
+            "name": "last_name",
+            "type": "last_name"
+        },
+        {
+            "name": "email",
+            "type": "email"
+        },
+        {
+            "name": "address",
+            "type": "address"
+        },
+        {
+            "name": "created_at",
+            "type": "date_this_year"
+        }
+    ]
+}
